@@ -1,0 +1,36 @@
+steel-futures-bloomberg/
+  README.md
+  pyproject.toml
+  .gitignore
+  .env.example
+  Makefile
+  src/
+    steel_bbg/
+      __init__.py
+      config.py
+      logging_setup.py
+      tickers.py
+      exceptions.py
+      bloomberg/
+        __init__.py
+        session.py
+        refdata.py
+        historical.py
+      adapters/
+        __init__.py
+        base.py
+        bloomberg_live.py
+        mock.py
+      pipeline/
+        __init__.py
+        pull.py
+        transform.py
+        storage.py
+      cli.py
+  tests/
+    test_cli.py
+    test_mock_adapter.py
+    test_transform.py
+  scripts/
+    pull_steel_futures.py
+
